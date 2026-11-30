@@ -1,6 +1,17 @@
 \# CalcuUni
 
+Sistema de calculadora para estudiantes universitarios.
 
 
-Aplicacion web para realizar operaciones básicas en una calculadora.
+Permite realizar operaciones básicas en una calculadora.
 
+## Tecnologias utilizadas
+
+- HTML
+- CSS
+- JavaScript
+- Git y GitHub
+
+## Funcionalidades
+
+- realizar operaciones
