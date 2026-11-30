@@ -15,3 +15,4 @@ Permite realizar operaciones básicas en una calculadora.
 ## Funcionalidades
 
 - realizar operaciones
+Para ejecutar CalcuUni, abrir index.html en el navegador.
